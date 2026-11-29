@@ -1,3 +1,5 @@
+export const preferredRegion = 'sin1'
+
 import { NextResponse } from 'next/server'
 import { ai } from '@/lib/gemini'
 import { getUser, getUserClient, corsHeaders, unauthorizedResponse } from '@/lib/auth'
