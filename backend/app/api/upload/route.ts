@@ -1,5 +1,3 @@
-export const preferredRegion = 'sin1'
-
 import { NextResponse } from 'next/server'
 import { supabase } from '@/lib/supabase'
 import { getUser, corsHeaders, unauthorizedResponse } from '@/lib/auth'

@@ -1,5 +1,3 @@
-export const preferredRegion = 'sin1'
-
 import { NextResponse } from 'next/server'
 import { getUser, getUserClient, corsHeaders, unauthorizedResponse } from '@/lib/auth'
 
